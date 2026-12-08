@@ -54,7 +54,7 @@ a { color: var(--gold); }
 }
 .lede { font-size: 20px; margin: 0 auto 14px; max-width: 620px; }
 .meta { font-size: 14px; line-height: 1.8; letter-spacing: 0.16em; color: var(--muted); text-transform: uppercase; margin: 22px 0; }
-.soon-line { color: var(--muted); font-size: 17px; margin: 18px 0; }
+.soon-line { color: var(--gold); font-weight: 700; font-size: 18px; margin: 18px 0; }
 .cta {
   display: inline-block; padding: 14px 34px; border-radius: 999px; background: var(--gold); color: var(--base);
   font-weight: 700; font-size: 18px; text-decoration: none;
