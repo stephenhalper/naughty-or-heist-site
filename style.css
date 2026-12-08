@@ -121,3 +121,31 @@ li { margin: 6px 0; }
 
 footer { border-top: 1px solid var(--line); padding: 28px 24px 40px; text-align: center; color: var(--muted); font-size: 15px; }
 footer a { color: var(--muted); margin: 0 10px; }
+
+/* Waitlist form */
+.tipoff { max-width: 540px; margin: 22px auto 0; text-align: center; }
+.tip-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tipoff input[type=email], .tipoff input[type=text] {
+  width: 100%; padding: 13px 16px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--panel); color: var(--ivory); font: inherit; font-size: 17px;
+}
+.tipoff input::placeholder { color: var(--muted); opacity: 0.8; }
+.tipoff input:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: var(--gold); }
+.tip-phone { border: 0; padding: 0; margin: 14px 0 4px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.tip-phone legend { width: 100%; padding: 0; margin-bottom: 8px; color: var(--muted); font-size: 15px; text-align: center; }
+.tip-phone label {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 20px; border: 1px solid var(--line);
+  border-radius: 999px; cursor: pointer; font-size: 17px;
+}
+.tip-phone label:has(input:checked) { border-color: var(--gold); background: rgba(217, 190, 132, 0.12); color: var(--gold); }
+.tipoff input[type=radio], .tipoff input[type=checkbox] { accent-color: var(--gold); width: 18px; height: 18px; margin: 0; }
+.tip-age { display: flex; width: fit-content; align-items: center; gap: 10px; margin: 14px auto 18px; color: var(--muted); font-size: 16px; cursor: pointer; }
+.tipoff .cta { border: 0; cursor: pointer; font-family: inherit; }
+.tipoff .cta:disabled { opacity: 0.6; cursor: default; }
+.tip-status { color: #f2a7a7; font-size: 15px; margin: 10px 0 0; }
+.tip-status:empty { display: none; }
+.tip-note { color: var(--muted); font-size: 14px; line-height: 1.5; margin: 12px auto 0; max-width: 440px; }
+.tip-note a { color: var(--muted); }
+.tip-done { font-family: "Bodoni Moda", Georgia, serif; font-style: italic; font-weight: 500; font-size: 26px; color: var(--gold); margin: 8px 0 0; }
+.hero .kicker { margin: 6px 0 24px; }
+@media (max-width: 640px) { .tip-fields { grid-template-columns: 1fr; } }

@@ -34,7 +34,22 @@
   <p class="lede">Welcome to Naughty or Heist, a glamorous adults-only party game where daring disguises, cheeky challenges, ridiculous revelations, and double-crossing friends are all part of the plan.</p>
   <p class="meta">2–8 players · One phone · Two ways to play · Ages 18+</p>
   <p class="soon-line">Coming soon to Google Play and the App Store.<br>Get the first tip-off when the heist goes live.</p>
-  <a class="cta" href="mailto:shhh@naughtyorheist.com?subject=Tip%20me%20off">Get the Tip-Off</a>
+  <span id="tip-off"></span>
+  <form class="tipoff" action="https://app.kit.com/forms/10300825/subscriptions" method="post">
+    <div class="tip-fields">
+      <input type="email" name="email_address" required placeholder="Your email" autocomplete="email" aria-label="Email address">
+      <input type="text" name="fields[first_name]" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name (optional)">
+    </div>
+    <fieldset class="tip-phone">
+      <legend>Your phone</legend>
+      <label><input type="radio" name="fields[phone]" value="iPhone" required> iPhone</label>
+      <label><input type="radio" name="fields[phone]" value="Android"> Android</label>
+    </fieldset>
+    <label class="tip-age"><input type="checkbox" required> I'm 18 or older</label>
+    <button class="cta" type="submit">Get the Tip-Off</button>
+    <p class="tip-status" role="status" aria-live="polite"></p>
+    <p class="tip-note">One tip-off when the heist goes live, plus the occasional sneak peek. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p>
+  </form>
 </header>
 
 <main class="wrap">
@@ -134,8 +149,22 @@
   <p>The mansion is ready. The jewels are waiting. The crew is almost assembled.</p>
   <p class="kicker">All that's missing is you.</p>
   <p>Naughty or Heist is coming soon to Android and iOS.</p>
-  <a class="cta" href="mailto:shhh@naughtyorheist.com?subject=Tip%20me%20off">Get the Tip-Off</a>
   <p class="soon-line">Be among the first to know when the doors open.</p>
+  <form class="tipoff" action="https://app.kit.com/forms/10300825/subscriptions" method="post">
+    <div class="tip-fields">
+      <input type="email" name="email_address" required placeholder="Your email" autocomplete="email" aria-label="Email address">
+      <input type="text" name="fields[first_name]" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name (optional)">
+    </div>
+    <fieldset class="tip-phone">
+      <legend>Your phone</legend>
+      <label><input type="radio" name="fields[phone]" value="iPhone" required> iPhone</label>
+      <label><input type="radio" name="fields[phone]" value="Android"> Android</label>
+    </fieldset>
+    <label class="tip-age"><input type="checkbox" required> I'm 18 or older</label>
+    <button class="cta" type="submit">Get the Tip-Off</button>
+    <p class="tip-status" role="status" aria-live="polite"></p>
+    <p class="tip-note">One tip-off when the heist goes live, plus the occasional sneak peek. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p>
+  </form>
   <p class="meta">18+ only. Play responsibly. Trust selectively.</p>
 </section>
 
@@ -146,5 +175,6 @@
   <p>© 2026 Naughty or Heist</p>
 </footer>
 
+<script src="waitlist.js"></script>
 </body>
 </html>
