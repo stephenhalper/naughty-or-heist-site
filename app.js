@@ -134,7 +134,6 @@
         '<div class="done">' +
         '<p class="tip-done">You\'re in, accomplice.</p>' +
         '<p>Your identity has been recorded. Your alibi is being prepared.</p>' +
-        '<p class="tip-note"><b>One last step:</b> confirm your email from the message we just sent. Not there in a few minutes? Check spam or promotions.</p>' +
         '<p>We\'ll be in touch when it\'s time to assemble the crew. In the meantime, recruit someone you definitely shouldn\'t trust.</p>' +
         shareButtons('signup') + '</div>';
       wireShare(form);
