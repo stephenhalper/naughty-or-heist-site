@@ -23,13 +23,14 @@
   </div>
 </nav>
 
-<header class="hero">
+<header class="hero simple">
   <img class="icon" src="icon.png" alt="Naughty or Heist app icon">
   <p class="eyebrow">You're in</p>
   <h1 class="headline">Welcome to the crew.</h1>
   <p class="lede">Your email is confirmed. When Naughty or Heist goes live on Google Play and the App Store, you'll be the first to get the tip-off.</p>
   <p class="kicker">Until then, act natural.</p>
   <a class="cta" href="index.html">Back to the Hideout</a>
+  <div class="share-row" data-share="confirmed"><button type="button" class="ghost" data-act="share">Recruit an accomplice</button><button type="button" class="ghost" data-act="copy">Copy link</button></div>
 </header>
 
 <footer>
@@ -38,6 +39,8 @@
   <a href="mailto:shhh@naughtyorheist.com">shhh@naughtyorheist.com</a>
   <p>© 2026 Naughty or Heist</p>
 </footer>
+<script src="app.js" defer></script>
+<script>addEventListener("DOMContentLoaded",function(){if(window.nohTrack)nohTrack("confirmed");if(window.nohShare)nohShare.wire(document.querySelector(".hero"));});</script>
 
 </body>
 </html>

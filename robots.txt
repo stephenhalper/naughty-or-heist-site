@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /confirmed.html
+
+Sitemap: https://naughtyorheist.com/sitemap.xml
