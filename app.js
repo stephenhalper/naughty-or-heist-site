@@ -5,7 +5,7 @@
   /* ---------- Analytics (GoatCounter, free and cookie-free) ----------
      Set GOATCOUNTER_CODE to the code chosen at goatcounter.com (e.g. 'naughtyorheist').
      While it is empty nothing is sent anywhere; events are only kept in window.nohEvents. */
-  var GOATCOUNTER_CODE = '';
+  var GOATCOUNTER_CODE = 'naughtyorheist';
   var SITE = 'https://naughtyorheist.com/';
   window.nohEvents = [];
 
