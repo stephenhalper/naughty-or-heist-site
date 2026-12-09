@@ -60,6 +60,12 @@
   if (attr.isNew) track('land', attr.content ? attr.content.replace(/[^a-z0-9_-]/gi, '').slice(0, 40) : '');
 
   /* ---------- Waitlist forms (Kit, double opt-in) ---------- */
+  // Instant phone alert for the owner via ntfy.sh. Sends only an event line and the traffic source, never the email address.
+  var NTFY_TOPIC = 'noh-signups-cc4995954cf5';
+  function ping(msg) {
+    if (!NTFY_TOPIC) return;
+    try { fetch('https://ntfy.sh/' + NTFY_TOPIC, { method: 'POST', body: msg + ' (from ' + attr.source + ')', keepalive: true }); } catch (e) {}
+  }
   var JOINED = 'noh_joined';
   function joinedBefore() { try { return localStorage.getItem(JOINED) === '1'; } catch (e) { return false; } }
 
@@ -100,13 +106,14 @@
         if (!res.ok) throw new Error(res.status);
         var json = await res.json();
         if (json.status === 'success') { return done(); }
-        if (json.status === 'quarantined' && json.url) { track('signup-check', where); location.href = json.url; return; }
+        if (json.status === 'quarantined' && json.url) { track('signup-check', where); ping('Waitlist signup sent to Kit robot check'); location.href = json.url; return; }
         throw new Error('not accepted');
       } catch (err) {
         sending = false;
         btn.disabled = false;
         btn.innerHTML = btnHTML;
         track('signup-error', where);
+        ping('Waitlist signup FAILED: ' + String(err && err.message || err).slice(0, 60));
         status.textContent = "That didn't go through. Check your email address and try again, or write to shhh@naughtyorheist.com.";
       }
     });
@@ -119,6 +126,7 @@
 
     function done() {
       // Only the first successful signup from this browser counts as a new conversion.
+      ping('New Naughty or Heist waitlist signup');
       if (!joinedBefore()) { track('signup', where); }
       else { track('signup-repeat', where); }
       try { localStorage.setItem(JOINED, '1'); } catch (e) {}
